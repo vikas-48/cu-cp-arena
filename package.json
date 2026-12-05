@@ -1,8 +1,15 @@
 {
   "name": "cp-arena",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Competitive programming leaderboard, attendance and quizzes",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
 }
